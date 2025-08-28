@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4A84E568-CA86-4510-8CD0-90D3EF9B65F9}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Rothko</RootNamespace>
+    <AssemblyName>Rothko</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>45d821a1</NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <CodeAnalysisIgnoreGeneratedCode>true</CodeAnalysisIgnoreGeneratedCode>
+    <RunCodeAnalysis>true</RunCodeAnalysis>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <CodeAnalysisRuleSet>..\Rothko.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RunCodeAnalysis>true</RunCodeAnalysis>
+    <CodeAnalysisIgnoreGeneratedCode>true</CodeAnalysisIgnoreGeneratedCode>
+    <CodeAnalysisRuleSet>..\Rothko.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>true</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>key.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="NullGuard, Version=1.4.4.0, Culture=neutral, PublicKeyToken=1958ac8092168428, processorArchitecture=MSIL">
+      <HintPath>..\packages\NullGuard.Fody.1.4.4\Lib\portable-net4+sl5+wpa81+wp8+win8+MonoAndroid16+MonoTouch40\NullGuard.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\SolutionInfo.cs">
+      <Link>Properties\SolutionInfo.cs</Link>
+    </Compile>
+    <Compile Include="AssemblyFacade.cs" />
+    <Compile Include="DependencyRegistrationHelper.cs" />
+    <Compile Include="DirectoryInfo.cs" />
+    <Compile Include="Environment.cs" />
+    <Compile Include="FileInfo.cs" />
+    <Compile Include="FileSystemInfo.cs" />
+    <Compile Include="FileSystemWatcher.cs" />
+    <Compile Include="GlobalSuppressions.cs" />
+    <Compile Include="Infrastructure\BrowseDirectoryResult.cs" />
+    <Compile Include="Infrastructure\Browser.cs" />
+    <Compile Include="Infrastructure\DialogFacade.cs" />
+    <Compile Include="Infrastructure\DirectoryFacade.cs" />
+    <Compile Include="Infrastructure\EnumerableExtensions.cs" />
+    <Compile Include="Infrastructure\ExceptionExtensions.cs" />
+    <Compile Include="Infrastructure\FileFacade.cs" />
+    <Compile Include="Infrastructure\IAssemblyFacade.cs" />
+    <Compile Include="Infrastructure\IBrowser.cs" />
+    <Compile Include="Infrastructure\IDialogFacade.cs" />
+    <Compile Include="Infrastructure\DialogFacadeExtensions.cs" />
+    <Compile Include="Infrastructure\IDirectoryFacade.cs" />
+    <Compile Include="Infrastructure\IDirectoryInfo.cs" />
+    <Compile Include="Infrastructure\IEnvironment.cs" />
+    <Compile Include="Infrastructure\IFileSystemWatcher.cs" />
+    <Compile Include="Infrastructure\IFileFacade.cs" />
+    <Compile Include="Infrastructure\IOperatingSystem.cs" />
+    <Compile Include="Infrastructure\IFileInfo.cs" />
+    <Compile Include="Infrastructure\IFileSystemInfo.cs" />
+    <Compile Include="Infrastructure\IOperatingSystemInfo.cs" />
+    <Compile Include="Infrastructure\IRegistry.cs" />
+    <Compile Include="Infrastructure\IRegistryKey.cs" />
+    <Compile Include="Infrastructure\OpenDialogResult.cs" />
+    <Compile Include="Infrastructure\RegistryExtensions.cs" />
+    <Compile Include="Infrastructure\SaveDialogResult.cs" />
+    <Compile Include="Net\HttpListenerContextWrapper.cs" />
+    <Compile Include="Net\HttpListenerRequestWrapper.cs" />
+    <Compile Include="Net\HttpListenerResponseWrapper.cs" />
+    <Compile Include="Net\HttpListenerWrapper.cs" />
+    <Compile Include="Net\IHttpListener.cs" />
+    <Compile Include="Net\IHttpListenerContext.cs" />
+    <Compile Include="Net\IHttpListenerRequest.cs" />
+    <Compile Include="Net\IHttpListenerResponse.cs" />
+    <Compile Include="Net\INetFactory.cs" />
+    <Compile Include="Net\NetFactory.cs" />
+    <Compile Include="OperatingSystemInfo.cs" />
+    <Compile Include="OperatingSystemFacade.cs" />
+    <Compile Include="Processes\IProcess.cs" />
+    <Compile Include="Processes\IProcessLocator.cs" />
+    <Compile Include="Processes\IProcessStarter.cs" />
+    <Compile Include="Processes\NullProcess.cs" />
+    <Compile Include="Processes\ProcessLocator.cs" />
+    <Compile Include="Processes\ProcessStarter.cs" />
+    <Compile Include="Processes\ProcessWrapper.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Registry.cs" />
+    <Compile Include="RegistryKey.cs" />
+    <Compile Include="Threading\IMemoryMappedFile.cs" />
+    <Compile Include="Threading\ISemaphore.cs" />
+    <Compile Include="Threading\ISystemSemaphore.cs" />
+    <Compile Include="Threading\MemoryMappedFileWrapper.cs" />
+    <Compile Include="Threading\IMemoryMappedFileFactory.cs" />
+    <Compile Include="Threading\MemoryMappedFileFactory.cs" />
+    <Compile Include="Threading\SystemSemaphore.cs" />
+    <Compile Include="Win32\NativeMethods.cs" />
+    <Compile Include="Win32\PROCESS_BASIC_INFORMATION.cs" />
+    <Compile Include="Win32\SafeNativeMethods.cs" />
+    <Compile Include="Win32\ShowWindowOption.cs" />
+    <Compile Include="Win32\SystemMetric.cs" />
+    <Compile Include="Win32\UnsafeNativeMethods.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <CodeAnalysisDictionary Include="..\CodeAnalysisDictionary.xml">
+      <Link>Properties\CodeAnalysisDictionary.xml</Link>
+    </CodeAnalysisDictionary>
+    <Content Include="FodyWeavers.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="key.snk" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Fody.1.29.3\build\portable-net+sl+win+wpa+wp\Fody.targets" Condition="Exists('..\packages\Fody.1.29.3\build\portable-net+sl+win+wpa+wp\Fody.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Fody.1.29.3\build\portable-net+sl+win+wpa+wp\Fody.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Fody.1.29.3\build\portable-net+sl+win+wpa+wp\Fody.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
